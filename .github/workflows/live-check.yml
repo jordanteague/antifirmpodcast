@@ -1,0 +1,35 @@
+name: Live check
+
+# After each deploy, fetch antifirm.com and report which episode pages are live and
+# which YouTube videos they embed, so a deploy can be verified without a browser.
+on:
+  workflow_run:
+    workflows: ["Deploy to GitHub Pages"]
+    types: [completed]
+  pull_request:
+    paths: [.github/workflows/live-check.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check antifirm.com
+        run: |
+          set -u
+          bust="?check=$(date +%s)"
+          home=$(curl -sSL "https://antifirm.com/$bust")
+          links=$(echo "$home" | grep -o 'href="/episodes/[^"#]*' | sed 's/href="//' | sort -u)
+          echo "::notice title=Home page episodes::$(echo $links)"
+          for path in $links; do
+            page=$(curl -sSL -w '\n%{http_code}' "https://antifirm.com$path$bust")
+            code=$(echo "$page" | tail -1)
+            title=$(echo "$page" | grep -o '<title>[^<]*</title>' | head -1 | sed 's/<[^>]*>//g')
+            yt=$(echo "$page" | grep -o 'youtube-nocookie.com/embed/[A-Za-z0-9_-]*' | head -1 | sed 's|.*/||')
+            echo "::notice title=$path::HTTP $code | $title | youtube: ${yt:-none}"
+          done
+          nl=$(curl -sSL -o /dev/null -w '%{http_code}' "https://antifirm.com/newsletter/$bust")
+          echo "::notice title=/newsletter/::HTTP $nl"
