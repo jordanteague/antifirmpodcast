@@ -1,7 +1,7 @@
 {
   "_note": "Extra details the RSS feed doesn't carry, keyed by each episode's guid from the feed. category is one of: business, law, risk, other. youtubeId is the part after watch?v= in the episode's YouTube link; it sets the Watch link and the thumbnail. Episodes not listed here still appear, just without a category or YouTube link. byNumber holds the same details keyed by episode number, for an episode that isn't in the feed yet (no guid). Page extras: slug (URL), hosts, showNotes (paragraphs), chapters ([{time: 'mm:ss', title}]), transcript (file name in data/transcripts/ without .json).",
   "episodes": {
-    "92bdf63c-e406-4a4f-b9e4-ed857c32ef8e": {
+    "a351a663-0d35-4176-a9ce-40e35ade9d4c": {
       "category": null,
       "youtubeId": "B_c8vtBOm6o"
     }
@@ -9,7 +9,7 @@
   "byNumber": {
     "1": {
       "category": "law",
-      "youtubeId": null,
+      "youtubeId": "4vbup8ASTvE",
       "slug": "mailing-it-in",
       "showNotes": [
         "George's answer to “what bothers you most about the legal profession?” takes one word: mediocrity. Lawyers mailing it in, from the solo down the street to the AmLaw 50 firm that still gets the client's name wrong in the deal documents.",
@@ -59,7 +59,7 @@
     },
     "2": {
       "category": "law",
-      "youtubeId": null,
+      "youtubeId": "Wh8Aj_gAVEE",
       "slug": "everyone-is-ai-native-now",
       "showNotes": [
         "George and Jordan open with an announcement: as of five minutes ago, Campbell Teague is an “AI native” firm. Then they take the label apart. Calling yourself AI native, George says, is like being a pencil-native firm in the 1930s, and Jordan suspects it usually means “we bought a ChatGPT subscription.”",
