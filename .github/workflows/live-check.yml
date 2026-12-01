@@ -40,5 +40,13 @@ jobs:
             dates=$(echo "$page" | grep -oE '(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]* [0-9]{1,2},? [0-9]{4}' | sort -u | tr '\n' '|')
             echo "::notice title=$path::HTTP $code | $title | youtube: ${yt:-none} | dates: ${dates:-none}"
           done
-          nl=$(curl -sSL -o /dev/null -w '%{http_code}' "https://antifirm.com/newsletter/$bust")
-          echo "::notice title=/newsletter/::HTTP $nl"
+      # GitHub shows at most 10 notices per step, so the newsletter pages get their own step.
+      - name: Check newsletter pages
+        run: |
+          bust="?check=$(date +%s)"
+          for path in /newsletter/ /newsletter/issue-01/; do
+            page=$(curl -sSL -w '\n%{http_code}' "https://antifirm.com$path$bust")
+            code=$(echo "$page" | tail -1)
+            title=$(echo "$page" | grep -o '<title>[^<]*</title>' | head -1 | sed 's/<[^>]*>//g')
+            echo "::notice title=$path::HTTP $code | $title"
+          done
