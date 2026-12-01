@@ -14,11 +14,17 @@ export const site = {
   tagline: "Business. Law. Other things.",
   description:
     "A podcast about the things that sound boring—until they’re your problem.",
-  /** Episodes come from this feed at build time. */
-  feedUrl: "https://api.riverside.com/hosting/EhWysD90.rss",
+  /** Episodes come from this feed at build time: the Spotify for Creators feed, which is the show's canonical feed (Apple subscribes to it too). */
+  feedUrl: "https://anchor.fm/s/119848a18/podcast/rss",
   /** Set to the trailer's YouTube link once known; until then the button falls back to the YouTube channel. */
   trailerUrl: "",
   links,
+  /** Video featured in the "Watch" section below the episodes. Leave youtubeId empty to hide the section. */
+  featuredVideo: {
+    youtubeId: "",
+    title: "Billed for the Meeting",
+    description: "An 8-bit music video about the billable hour. LEVEL 1. TARGET: 2,400 HRS. Press start.",
+  },
   /** Builders, Not Billers email newsletter (beehiiv). */
   newsletter: {
     beehiivFormId: "540f851d-0b76-4be9-9e48-635ec69ba875",
