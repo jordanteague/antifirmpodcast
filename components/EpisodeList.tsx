@@ -35,9 +35,6 @@ export function EpisodeList({ episodes }: { episodes: Episode[] }) {
                     )}
                   </span>
                   <span className="grid gap-1.5">
-                    {category.label && (
-                      <span className={`label text-[0.68rem] tracking-[0.14em] ${category.text}`}>{category.label}</span>
-                    )}
                     <span className={`leading-tight transition-colors ${category.hoverText}`}>{ep.title}</span>
                     <span className="label text-[0.68rem] tracking-[0.14em] text-text-secondary">
                       {episodeLabel(ep)}

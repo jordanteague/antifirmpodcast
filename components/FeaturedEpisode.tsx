@@ -53,12 +53,6 @@ export function FeaturedEpisode({ episode }: { episode: Episode }) {
         <div className="min-w-0">
           <p className="label mb-1.5 text-xs">
             {episodeLabel(episode)}
-            {category.label && (
-              <>
-                <span aria-hidden="true" className="text-text-secondary"> · </span>
-                <span className={category.text}>{category.label}</span>
-              </>
-            )}
           </p>
           <h3 id="latest-title" className="mb-3.5 text-balance text-[clamp(1.75rem,2.5vw,2.4rem)] leading-[1.1]">
             <a href={page} className="transition-colors hover:text-brand-lime">
