@@ -25,6 +25,7 @@ jobs:
           links=$(echo "$home" | grep -o 'href="/episodes/[^"#]*' | sed 's/href="//' | sort -u)
           hdr=$(curl -sSI "https://antifirm.com/$bust" | grep -iE '^(last-modified|age|x-cache|cache-control):' | tr -d '\r' | tr '\n' ' ')
           echo "::notice title=Home headers::$hdr"
+          echo "::notice title=Home page topic tags::Law=$(echo "$home" | grep -o '>Law<' | wc -l) Business=$(echo "$home" | grep -o '>Business<' | wc -l) Risk=$(echo "$home" | grep -o '>Risk<' | wc -l)"
           for extra in /episodes/mailing-it-in/ /episodes/everyone-is-ai-native-now/; do
             case " $links " in *" $extra "*) ;; *) links="$links $extra" ;; esac
           done
