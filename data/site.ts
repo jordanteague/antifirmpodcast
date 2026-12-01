@@ -21,7 +21,7 @@ export const site = {
   links,
   /** Video featured in the "Watch" section below the episodes. Leave youtubeId empty to hide the section. */
   featuredVideo: {
-    youtubeId: "",
+    youtubeId: "SFyGHuo0naA",
     title: "Billed for the Meeting",
     description: "An 8-bit music video about the billable hour. LEVEL 1. TARGET: 2,400 HRS. Press start.",
   },
