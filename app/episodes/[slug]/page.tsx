@@ -98,12 +98,6 @@ export default async function EpisodePage({ params }: Props) {
               <div className="min-w-0 self-center">
                 <p className="label flex flex-wrap items-center gap-x-4 gap-y-2 text-[0.75rem] sm:text-[0.8125rem]">
                   <span>{label}</span>
-                  {category.label && (
-                    <>
-                      <span aria-hidden="true" className="size-2 rounded-full bg-olive" />
-                      <span>{category.label}</span>
-                    </>
-                  )}
                   {minutes && <span>{minutes} min</span>}
                 </p>
                 <h1 className={`mt-5 text-balance tracking-[-0.02em] sm:mt-7 ${headlineSize(ep.title)}`}>{ep.title}</h1>
