@@ -23,6 +23,11 @@ jobs:
           bust="?check=$(date +%s)"
           home=$(curl -sSL "https://antifirm.com/$bust")
           links=$(echo "$home" | grep -o 'href="/episodes/[^"#]*' | sed 's/href="//' | sort -u)
+          hdr=$(curl -sSI "https://antifirm.com/$bust" | grep -iE '^(last-modified|age|x-cache|cache-control):' | tr -d '\r' | tr '\n' ' ')
+          echo "::notice title=Home headers::$hdr"
+          for extra in /episodes/mailing-it-in/ /episodes/everyone-is-ai-native-now/; do
+            case " $links " in *" $extra "*) ;; *) links="$links $extra" ;; esac
+          done
           echo "::notice title=Home page episodes::$(echo $links)"
           for path in $links; do
             page=$(curl -sSL -w '\n%{http_code}' "https://antifirm.com$path$bust")
