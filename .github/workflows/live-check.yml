@@ -25,6 +25,7 @@ jobs:
           links=$(echo "$home" | grep -o 'href="/episodes/[^"#]*' | sed 's/href="//' | sort -u)
           hdr=$(curl -sSI "https://antifirm.com/$bust" | grep -iE '^(last-modified|age|x-cache|cache-control):' | tr -d '\r' | tr '\n' ' ')
           echo "::notice title=Home headers::$hdr"
+          echo "::notice title=Home page dates::$(echo "$home" | grep -oE '<time[^>]*>[^<]*</time>' | sed 's/<[^>]*>//g' | tr '\n' '|')"
           echo "::notice title=Home page topic tags::Law=$(echo "$home" | grep -o '>Law<' | wc -l) Business=$(echo "$home" | grep -o '>Business<' | wc -l) Risk=$(echo "$home" | grep -o '>Risk<' | wc -l)"
           for extra in /episodes/mailing-it-in/ /episodes/everyone-is-ai-native-now/; do
             case " $links " in *" $extra "*) ;; *) links="$links $extra" ;; esac
@@ -35,7 +36,8 @@ jobs:
             code=$(echo "$page" | tail -1)
             title=$(echo "$page" | grep -o '<title>[^<]*</title>' | head -1 | sed 's/<[^>]*>//g')
             yt=$(echo "$page" | grep -o 'youtube-nocookie.com/embed/[A-Za-z0-9_-]*' | head -1 | sed 's|.*/||')
-            echo "::notice title=$path::HTTP $code | $title | youtube: ${yt:-none}"
+            dates=$(echo "$page" | grep -oE '(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]* [0-9]{1,2},? [0-9]{4}' | sort -u | tr '\n' '|')
+            echo "::notice title=$path::HTTP $code | $title | youtube: ${yt:-none} | dates: ${dates:-none}"
           done
           nl=$(curl -sSL -o /dev/null -w '%{http_code}' "https://antifirm.com/newsletter/$bust")
           echo "::notice title=/newsletter/::HTTP $nl"
