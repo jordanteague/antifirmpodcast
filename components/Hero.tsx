@@ -40,6 +40,12 @@ export function Hero({ trailerHref }: { trailerHref: string }) {
           >
             {site.description}
           </p>
+          <p
+            className="anim-rise label mt-4 text-brand-lime"
+            style={{ "--delay": "530ms" } as React.CSSProperties}
+          >
+            New episodes every Tuesday.
+          </p>
           <div className="anim-rise mt-8 flex flex-wrap gap-4 md:gap-7" style={{ "--delay": "580ms" } as React.CSSProperties}>
             <Button href={trailerHref}>
               <PlayIcon />
