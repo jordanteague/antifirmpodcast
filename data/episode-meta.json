@@ -126,6 +126,116 @@
         }
       ],
       "transcript": "ep002"
+    },
+    "3": {
+      "slug": "briefly-your-honor",
+      "hosts": [
+        "Jordan Teague",
+        "George Campbell"
+      ],
+      "category": "law",
+      "youtubeId": "xog1S9hgzJM",
+      "showNotes": [
+        "Jordan and George share one pet peeve above all others: the lawyer who stands up, says \"Briefly, Your Honor,\" and then isn't. In writing it's the wall of text: no paragraphs, no bullet points, one giant block in your inbox.",
+        "They trace the habit back to law school exams that reward dumping everything on the page, and forward to its AI-era cousin, the \"meat proxy\": the person who passes AI output up the chain without reading it. Then they get into why fear-driven lawyering produces caveat-stuffed emails, why clients would rather hear \"here's what I'd do\" than a list of every option, and why the shorter brief usually takes longer to write.",
+        "They close on fixes: training lawyers to speak, putting the TL;DR first and the bullet points second, outlining before writing, and managing client expectations early. George's verdict: concise, clear communication is the job.",
+        "Not legal advice. Obviously."
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Cold open"
+        },
+        {
+          "time": "00:09",
+          "title": "Intro"
+        },
+        {
+          "time": "00:28",
+          "title": "The shared pet peeve"
+        },
+        {
+          "time": "01:12",
+          "title": "\"Briefly, Your Honor\""
+        },
+        {
+          "time": "03:01",
+          "title": "The wall of text"
+        },
+        {
+          "time": "03:43",
+          "title": "How law school exams train it"
+        },
+        {
+          "time": "06:53",
+          "title": "The meat proxy"
+        },
+        {
+          "time": "07:45",
+          "title": "The copy-machine associate"
+        },
+        {
+          "time": "08:36",
+          "title": "Risk aversion and the CYA email"
+        },
+        {
+          "time": "11:42",
+          "title": "\"Tell me what to do\""
+        },
+        {
+          "time": "12:33",
+          "title": "Bring a recommendation"
+        },
+        {
+          "time": "13:44",
+          "title": "The big binder problem"
+        },
+        {
+          "time": "14:15",
+          "title": "Why the shorter brief takes longer"
+        },
+        {
+          "time": "15:35",
+          "title": "Skin in the game"
+        },
+        {
+          "time": "17:11",
+          "title": "Teaching lawyers to speak"
+        },
+        {
+          "time": "19:55",
+          "title": "The future is explaining the why"
+        },
+        {
+          "time": "20:22",
+          "title": "Would you let a bot decide?"
+        },
+        {
+          "time": "21:53",
+          "title": "In defense of bullet points"
+        },
+        {
+          "time": "23:02",
+          "title": "TL;DR first, then the logic"
+        },
+        {
+          "time": "23:42",
+          "title": "Outline before you write"
+        },
+        {
+          "time": "24:04",
+          "title": "Managing expectations"
+        },
+        {
+          "time": "25:26",
+          "title": "Communication is the job"
+        },
+        {
+          "time": "26:51",
+          "title": "Outro"
+        }
+      ],
+      "transcript": "ep003"
     }
   }
 }
