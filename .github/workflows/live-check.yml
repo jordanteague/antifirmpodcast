@@ -50,3 +50,24 @@ jobs:
             title=$(echo "$page" | grep -o '<title>[^<]*</title>' | head -1 | sed 's/<[^>]*>//g')
             echo "::notice title=$path::HTTP $code | $title"
           done
+      # Release-day check: is the newest episode in the Spotify feed, on Apple, and public on YouTube?
+      - name: Check release sources
+        shell: python3 {0}
+        run: |
+          import json, time, urllib.request, xml.etree.ElementTree as ET
+          def get(u):
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=30) as r:
+                      return r.status, r.read()
+              except urllib.error.HTTPError as e:
+                  return e.code, b""
+          code, body = get(f"https://anchor.fm/s/119848a18/podcast/rss?check={int(time.time())}")
+          items = ET.fromstring(body).findall("./channel/item")[:3] if code == 200 else []
+          feed = " | ".join(f"{i.findtext('title')} ({i.findtext('pubDate')})" for i in items)
+          print(f"::notice title=Spotify feed newest::HTTP {code} | {feed or 'none'}")
+          code, body = get("https://itunes.apple.com/lookup?id=6829585794&entity=podcastEpisode&limit=5")
+          eps = [x for x in json.loads(body or b"{}").get("results", []) if x.get("wrapperType") == "podcastEpisode"]
+          apple = " | ".join(f"{x.get('trackName')} ({x.get('releaseDate')})" for x in eps)
+          print(f"::notice title=Apple Podcasts newest::HTTP {code} | {apple or 'none'}")
+          code, _ = get("https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=xog1S9hgzJM&format=json")
+          print(f"::notice title=YouTube xog1S9hgzJM oembed::HTTP {code}")
