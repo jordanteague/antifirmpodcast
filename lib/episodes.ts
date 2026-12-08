@@ -64,10 +64,14 @@ export function formatDate(iso: string) {
  * (data/feed.sample.xml); otherwise FEED_URL, defaulting to the Riverside feed. A failed fetch
  * fails the build, so a deploy never replaces the live site with an empty episode list.
  */
+const buildStamp = process.env.GITHUB_RUN_ID ?? String(Math.floor(Date.now() / 600_000));
+
 async function loadFeedXml(): Promise<string> {
   if (process.env.FEED_FILE) return readFile(process.env.FEED_FILE, "utf8");
   const url = process.env.FEED_URL ?? site.feedUrl;
-  const res = await fetch(url, { cache: "force-cache" });
+  // The feed host's CDN can serve a copy that is hours old on release mornings, so ask for a fresh one.
+  const fresh = `${url}${url.includes("?") ? "&" : "?"}fresh=${buildStamp}`;
+  const res = await fetch(fresh, { cache: "force-cache" });
   if (!res.ok) throw new Error(`Could not load the podcast feed (${res.status}) from ${url}`);
   return res.text();
 }
