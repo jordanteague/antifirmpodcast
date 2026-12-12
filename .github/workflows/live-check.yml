@@ -44,7 +44,7 @@ jobs:
       - name: Check newsletter pages
         run: |
           bust="?check=$(date +%s)"
-          for path in /newsletter/ /newsletter/issue-01/; do
+          for path in /newsletter/ /newsletter/issue-01/ /privacy/; do
             page=$(curl -sSL -w '\n%{http_code}' "https://antifirm.com$path$bust")
             code=$(echo "$page" | tail -1)
             title=$(echo "$page" | grep -o '<title>[^<]*</title>' | head -1 | sed 's/<[^>]*>//g')
