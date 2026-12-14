@@ -236,6 +236,67 @@
         }
       ],
       "transcript": "ep003"
+    },
+    "6": {
+      "slug": "vibe-lawyering-congrats-thats-discoverable",
+      "hosts": [
+        "Jordan Teague",
+        "George Campbell"
+      ],
+      "category": "law",
+      "showNotes": [
+        "Your lawyer sends you a strategy memo, and the first thing you want to do is paste it into ChatGPT and ask if it's right. Jordan and George get why, and then explain why that second opinion could cost you the privilege that protected the memo in the first place.",
+        "They start with the difference between confidentiality and attorney-client privilege: an NDA keeps the other side quiet, but privilege keeps everyone out, the government included. Then they walk through how privilege gets waived, why your chat logs can be subpoenaed just like your Google searches, why it's different when your lawyer uses AI on your behalf, and how 30 pages of AI slop can run up your legal bill on top of the risk.",
+        "They close on what actually helps: using AI to fix business problems before they turn into lawsuits, the coming world of client bots checking in with law-firm bots, and the old-fashioned five-minute phone call with your lawyer, early.",
+        "Not legal advice. Obviously."
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Cold open"
+        },
+        {
+          "time": "00:15",
+          "title": "Intro"
+        },
+        {
+          "time": "00:38",
+          "title": "Fact-checking your lawyer with AI"
+        },
+        {
+          "time": "01:43",
+          "title": "Privilege vs. confidentiality"
+        },
+        {
+          "time": "05:52",
+          "title": "Why your AI chats are discoverable"
+        },
+        {
+          "time": "07:14",
+          "title": "Why lawyers can use AI"
+        },
+        {
+          "time": "10:01",
+          "title": "Using AI without your lawyer"
+        },
+        {
+          "time": "13:11",
+          "title": "Lawyers are fiduciaries. AI isn't."
+        },
+        {
+          "time": "15:22",
+          "title": "Bots talking to law-firm bots"
+        },
+        {
+          "time": "17:40",
+          "title": "What clients should actually do"
+        },
+        {
+          "time": "19:02",
+          "title": "Second opinions from AI"
+        }
+      ],
+      "transcript": "ep006"
     }
   }
 }

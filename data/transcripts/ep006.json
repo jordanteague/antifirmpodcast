@@ -1,0 +1,257 @@
+[
+  {
+    "start": 0.0,
+    "speaker": "Jordan Teague",
+    "text": "You can YOLO all day long if you want to and throw it into chat and get a second opinion. And maybe nothing bad will happen, but know that if you get sued, if you get investigated, those logs are discoverable. (Cold open)"
+  },
+  {
+    "start": 38.7,
+    "speaker": "George Campbell",
+    "text": "Okay, so let's talk about one thing that's happening to almost every lawyer in the country, which is they deliver something to the client and the client wants to go fact check them with Claude or ChatGPT or even worse, the free model of Gemini on Google's website."
+  },
+  {
+    "start": 56.2,
+    "speaker": "Jordan Teague",
+    "text": "Or DeepSeek."
+  },
+  {
+    "start": 56.8,
+    "speaker": "George Campbell",
+    "text": "Yeah, or Chinese open weight model. Things can get downhill from there. What say thee?"
+  },
+  {
+    "start": 62.7,
+    "speaker": "Jordan Teague",
+    "text": "So I understand the temptation. I know why a client wants to do that. On the one hand, Claude, ChatGPT, pick your favorite model, can give a lot of good insight. It can give a good first pass. It can help you contextualize what you want to bring to your lawyer. But there's a really dangerous issue that's implicated there, which is attorney-client privilege. And I think we might need to unpack what that is."
+  },
+  {
+    "start": 92.5,
+    "speaker": "George Campbell",
+    "text": "So tell us what is attorney-client privilege and why do you think most lay people, especially even some lawyers, misunderstand what is attorney-client privilege?"
+  },
+  {
+    "start": 103.6,
+    "speaker": "Jordan Teague",
+    "text": "Well, so let's talk about what it's not. Attorney-client privilege is not just privacy or confidentiality. It goes a step further. So probably a lot of our listeners have encountered an NDA in their life at some point."
+  },
+  {
+    "start": 117.3,
+    "speaker": "George Campbell",
+    "text": "A non-disclosure agreement."
+  },
+  {
+    "start": 118.3,
+    "speaker": "Jordan Teague",
+    "text": "That's right. A non-disclosure agreement where either they're agreeing not to talk about what's in the agreement or the business dealings with the other party or the other side's agreeing not to do that, or maybe it's mutual. So that's confidentiality. That's a contractual agreement between two parties to not disclose information. So just making it concrete. If George and I had an NDA with each other about some proprietary product we were building, George would not be allowed by contract to go share information with other people about it. And I wouldn't be allowed to either."
+  },
+  {
+    "start": 152.3,
+    "speaker": "George Campbell",
+    "text": "So that's contracted secrecy."
+  },
+  {
+    "start": 154.4,
+    "speaker": "Jordan Teague",
+    "text": "That's right. But what could happen? Let's say that we were developing something sketchy and the federal government got wind of it and they wanted to investigate and they came on premises and they seized our computers and they wanted to look into all of the information that we generated about this. They might be able to do that. It depends a bit, but they might be able to do that. Now let's talk about attorney-client privilege. It looks a little bit like what we just talked about, because let's pretend that I'm George's lawyer and he comes and he tells me some sob story about something going on and some legal issue that he has. I'm not allowed to go blab about that to other people. So that sounds a lot like the contractual agreement not to disclose information that we talked about, confidentiality. And lawyers do have a duty of confidentiality. But there is also this concept called privilege, which means not only am I not allowed to go blab about things, third parties, including the government, are not allowed to come pierce the veil and know about those communications. So if the federal government or some state authority wanted to come talk to me about what George told me when he was seeking my legal services, that would be game over. They wouldn't be allowed to do that."
+  },
+  {
+    "start": 238.2,
+    "speaker": "George Campbell",
+    "text": "Right. So who does the privilege belong to? Is that the lawyer who holds the privilege or the client?"
+  },
+  {
+    "start": 246.1,
+    "speaker": "Jordan Teague",
+    "text": "It's the client. But George, can you explain what that even means? What does it mean for a privilege to belong to someone?"
+  },
+  {
+    "start": 252.9,
+    "speaker": "George Campbell",
+    "text": "So privilege belongs to the person who has the ability to waive it and give it up. A client can come and tell us all kinds of things. And we are bound to keep that secret within the confines of the law firm. And we cannot disclose it to anyone else unless the client allows us to. Moreover, we cannot be compelled by a court or by the government or a policeman with a stick and a gun to give that information up under the constitution and the laws of the state and our ethics rules. But the client can say, oh, I'll allow you to tell them such and such thing. The thing most clients don't understand is there's a difference between allowing something and waiver of privilege. And sometimes if you allow too much, it becomes a waiver of all of the privilege. A perfect example is a client who's in a contentious business dispute, and he gets our whole analysis where we do our matter assessment and a strategy opinion. And we do a red team and we run down and hear all the possible ways the other side could win. And if we email that to the client and the client accidentally, instead of copying, let's say Jordan at Campbell Teague copies Jeff at other company who they're in the dispute with because they didn't check the email. Well, now all of that analysis that's been sent to the other side has been waived and they can use that in court and they can introduce it. And it's a big problem. The same thing can happen with ChatGPT because that is not your lawyer. And the courts are consistently saying across jurisdictions that whatever you put into your computer is not your lawyer. That's discoverable evidence. Just as before your Google searches, most people didn't bother going to find them unless they were in government prosecution. But more and more people are looking at subpoenaing Google to get your Google searches. What did you look up? Well, now they're figuring out what did you ask chat? And it's not just the information chat gave you back. It's what did you ask it? And what were the inputs into that context window?"
+  },
+  {
+    "start": 389.4,
+    "speaker": "Jordan Teague",
+    "text": "Right. And so just to be concrete, let's use that example of the strategy opinion that we put together for the client. So what happens with AI? So we send the strategy opinion to the client, then what?"
+  },
+  {
+    "start": 400.1,
+    "speaker": "George Campbell",
+    "text": "Well, the client then dumps it into AI and says, is this right? Tell me is it wrong? And AI gives it an answer that might be half right, might be half wrong. But now that whole strategy opinion has been waived because they pushed it into this AI model."
+  },
+  {
+    "start": 415.2,
+    "speaker": "Jordan Teague",
+    "text": "And practically speaking, how might that become a problem? Because last I checked, you know, my chats with Claude or ChatGPT or whatever, no one can really get to those"
+  },
+  {
+    "start": 425.6,
+    "speaker": "George Campbell",
+    "text": "Unless they send a subpoena to the model provider."
+  },
+  {
+    "start": 428.2,
+    "speaker": "Jordan Teague",
+    "text": "Right."
+  },
+  {
+    "start": 428.9,
+    "speaker": "George Campbell",
+    "text": "Exactly. And if you don't think they're logging everything you put in there, then you don't understand how this works."
+  },
+  {
+    "start": 434.7,
+    "speaker": "Jordan Teague",
+    "text": "So why is it okay for lawyers to use AI when they are putting together that strategy opinion, for example?"
+  },
+  {
+    "start": 442.9,
+    "speaker": "George Campbell",
+    "text": "Because thus far, the tools that a lawyer uses, just like the employees that a lawyer hires are deemed part of the law firm and the provision of legal advice. And so goes to something we tell clients that if you want AI to be used, ask your lawyer to do it for you. Just like if you want a confidential attorney-client privileged valuation of a business or an expert report, your lawyer needs to be the one who goes and does that as part of the legal representation, not you running off to hire some cybersecurity guy to figure out if you've got hacked because that's discoverable. If your lawyer does it, it can be privileged until you disclose it. Same thing happens with AI and especially AI note takers. We're not even going to get on that rabbit hole. But if you want to take notes on a meeting for something that's privileged or highly contentious, great, get your lawyer's firm to do it. We've all got AI note takers that we can fire up on a video call and use for those services. We have enterprise level, if you're doing it right, you have enterprise level agreements that guarantee those protections and attorney-client privilege and data retention, et cetera. So use that. But you've got to be very careful about the data you're creating. There's a graph out there somewhere on the internet about the amount of data humanity has created. And it's gone absolutely hockey stick logarithmic in the last 20 years."
+  },
+  {
+    "start": 528.6,
+    "speaker": "Jordan Teague",
+    "text": "And the problem is now there's a way to mine it because there was a very large period of time where it had gone hockey stick and you could sort of just disappear into the crowd because it would be very hard to find any particular digital footprint. But that's just not the case anymore. They just solved the Riemann hypothesis."
+  },
+  {
+    "start": 546.2,
+    "speaker": "George Campbell",
+    "text": "Exactly. Because it required massive amounts of manpower. Think about when we started just 20 years ago, I had a good friend of mine, a large firm and her first assignment was to go to the Virgin Islands. And she was so excited. She got down there and she spent three weeks in an un-air conditioned warehouse digging through bankers boxes of filings and receipts. If you didn't have the people to go manually do that, there was no way you could compete. Now, Claude could probably handle that entire warehouse in 30 seconds."
+  },
+  {
+    "start": 576.3,
+    "speaker": "Jordan Teague",
+    "text": "Right."
+  },
+  {
+    "start": 577.5,
+    "speaker": "George Campbell",
+    "text": "It's just, that's the game changer. And so to your point, not only can other people with lots of resources mine it, the little angry pro se at the end of the street can mine it. And that's a big game changer that people I don't really think are fully prepared to address."
+  },
+  {
+    "start": 595.8,
+    "speaker": "Jordan Teague",
+    "text": "Well, we'll be glad to subpoena a little angry pro se plaintiff's chat logs."
+  },
+  {
+    "start": 600.5,
+    "speaker": "George Campbell",
+    "text": "Yeah, exactly."
+  },
+  {
+    "start": 601.6,
+    "speaker": "Jordan Teague",
+    "text": "So this all strikes me as just a little fundamentally unfair. Is there any way for businesses to use AI to gain a legal advantage without engaging their lawyer?"
+  },
+  {
+    "start": 613.8,
+    "speaker": "George Campbell",
+    "text": "I think law firms could provide tool access to companies. For example, bigger companies have traditionally hired in-house general counsel where they hire a lawyer inside who will manage their outside legal representation, handle the routine stuff that they, whether it's lease agreements or vendor contracts or minor employment issues. I can see a world where the conduit or the software reseller, if you will, becomes law firms, where we'll give you as part of our outside general counsel representation, a seat on this AI platform with these limits. And you can use that to ask advice. And then that way, that whole context log or history log is already part of our system and we can jump in to assist when needed. And so I think you'll probably see law firms creating agents for the clients to use. That's a spicy take. Yeah. I think the law firm will create agents for the clients to use with certain guardrails, which will allow maybe some more general basic question, exploratory stuff or ways for them to run it by. Then the question will be for the client. Well, how do I know the lawyer's not gaming the agent to just say that the lawyer's always right? I don't know, but I don't see a way under current law. You correct me if I'm wrong, but I can't think of a way that a client can just go use software and get attorney-client privilege."
+  },
+  {
+    "start": 713.4,
+    "speaker": "Jordan Teague",
+    "text": "No, I agree. I think maybe we have to think a little bit outside the box when trying to think about how can clients gain legal advantage with AI right now. And perhaps it's not so much in the seeking kind of blessing of a strategy or something like that from AI going and saying, can I do this or is my lawyer right about this? But it's actually helping fix the problems before they arise. So using technology to improve their business efficiency and their customer relations. And I mean, this is a little bit of a cop out answer, but"
+  },
+  {
+    "start": 750.1,
+    "speaker": "George Campbell",
+    "text": "It's not a cop out at all. I would say over 80% of the time when we're advising a client on litigation, they don't have a lawsuit problem. They have a business problem that created the litigation. And just like we talked about on other episodes, we've got these perverse incentives in both medicine and law of treating the symptoms because it's more profitable to treat the symptoms than to get down and address the root cause. And so to your point, if they can use AI to go address the root cause of the problem, they eliminate all the bad symptoms of a deficiency in their operations."
+  },
+  {
+    "start": 791.1,
+    "speaker": "Jordan Teague",
+    "text": "And obviously, hopefully you know by now and probably anyone listening knows by now that in asking that question, this feels unfair. I was playing devil's advocate a bit because it is a fair trade in a way. And this is why. It's a very reductionist view to think that what lawyers are doing is just providing answers. They are fiduciaries. They have skin in the game. They have the threat of a malpractice lawsuit if they give bad advice. Your AI provider du jour is pretty much the exact opposite. No offense to AI providers, but just read the terms of service. They are not accepting any responsibility."
+  },
+  {
+    "start": 836.2,
+    "speaker": "George Campbell",
+    "text": "And they have limitation of liability."
+  },
+  {
+    "start": 838.0,
+    "speaker": "Jordan Teague",
+    "text": "Right. And so think of this as a rule that exists to protect you against yourself, because it is very tempting to hop in the chat and get the answer that you're looking for. But it's very dangerous to do that for a lot of reasons."
+  },
+  {
+    "start": 853.1,
+    "speaker": "George Campbell",
+    "text": "And let's talk about one other angle that sort of you call it a sidecar or a tangent that comes with that, which is you jump in the chat, you generate a bunch of AI slop. And then because you're very good at running the type of business you run, you didn't take the time to become a good lawyer. And so you don't know what in that AI slop is relevant and worth consideration. So then you're going to send 30 pages of slop back to a lawyer who's going to charge you by the hour to read all of that."
+  },
+  {
+    "start": 883.0,
+    "speaker": "Jordan Teague",
+    "text": "Exactly."
+  },
+  {
+    "start": 883.7,
+    "speaker": "George Campbell",
+    "text": "So you just ran up, not only did you put yourself in a precarious legal situation, you ran up your bill on top of it."
+  },
+  {
+    "start": 890.1,
+    "speaker": "Jordan Teague",
+    "text": "That's right. And so, I mean, I think to that point, even if privilege existed, you don't have the context to get a good answer from the AI tool. And I really honestly say that as someone who wants businesses to have every advantage that they can without having to come to us first. I really truly mean that. But trust us when we say it takes a lot of wisdom and experience from the School of Hard Knocks to know what context the AI needs to get a good answer in the space."
+  },
+  {
+    "start": 922.3,
+    "speaker": "George Campbell",
+    "text": "Absolutely. But I'll throw one other thing on there. I think there are ways that will be interesting because right now, most everyone thinks about AI as just chat. I ask it questions, it gives me answers. Not only is that directionally wrong for the way AI works, but it's not fully utilizing the tool. What we see on the, I'll call it, the cool kids call it the frontier these days, is using AI to do work under certain parameters. So there probably will be fairly shortly bots for companies who invest in this technology that are asking bots at the law firm questions. I think that's probably, if we're not, where I say that we'll be generating a bot that we sell or seats on a model or something like that, it won't be for the client to come in and ask questions. It will be for the bots that the client uses to do a gut check with the bot that provided by the law firm. And then certain triggers will bubble that up to the top or flag those for review or analysis when the human needs to intervene."
+  },
+  {
+    "start": 989.7,
+    "speaker": "Jordan Teague",
+    "text": "And would that require any modification to the existing privilege framework? And if not, why not?"
+  },
+  {
+    "start": 995.9,
+    "speaker": "George Campbell",
+    "text": "Theoretically, no. Practically speaking, yes. Because most of the people making the decisions about privilege are not up to speed on how the AI works. And so I think until the broader business and legal communities get a true understanding of the technology and what it's capable of, which is not knock on them, this is moving so fast, it's very hard to keep tabs on things. But until they catch up to speed, I would be very wary about doing that without some real clear guidance and clarifications."
+  },
+  {
+    "start": 1034.0,
+    "speaker": "Jordan Teague",
+    "text": "Well, because essentially, and correct me if you think I'm wrong, what we all need to be confident about is that the bot is an agent of the client."
+  },
+  {
+    "start": 1043.3,
+    "speaker": "George Campbell",
+    "text": "Exactly. And that the other bot is an agent of the law firm. That's right. And so that's why I said theoretically, no, because this is just old school agency law between principal and agent. There should be no debate about that. The problem is having everybody agree that this is a principal agent dynamic."
+  },
+  {
+    "start": 1059.3,
+    "speaker": "Jordan Teague",
+    "text": "Exactly."
+  },
+  {
+    "start": 1060.3,
+    "speaker": "George Campbell",
+    "text": "We just hated on all our clients using AI and dumping things in there because it could waive privilege and cost them a bunch of money. Let's follow our own advice instead of just fear mongering and listing off all the perils that could happen. What's a client to do? What's a good business to do that just wants to save money and not get in trouble and grow their business?"
+  },
+  {
+    "start": 1082.7,
+    "speaker": "Jordan Teague",
+    "text": "Well, I would always advise call your lawyer earlier versus later, because then you're strategizing together without a big messy fact pattern that you're trying to put the pieces back together and correct a bunch of mistakes. So I think that advice I would just echo that I always give, which is it's a lot easier to bring a lawyer in on the front end and say, \"We've got this idea. What say thee?\" And then the lawyer has a nice blank slate that they can work from and they're not having to wade through a mess."
+  },
+  {
+    "start": 1117.4,
+    "speaker": "George Campbell",
+    "text": "So I'll pick up on that and carry it a step further, which is there's nothing like a good old fashioned phone call. Humans are still superior to computers and being able to quickly communicate things and get on the same page about an idea, concept, or risk. A five minute phone call could save you a lot of trouble, especially if it's done early and proactively. What about the client who is unsure or uncertain about the advice their lawyer is giving them and wants a second set of eyes from AI?"
+  },
+  {
+    "start": 1155.2,
+    "speaker": "Jordan Teague",
+    "text": "I wouldn't do it. Unfortunately, this is risk reward. You can YOLO all day long if you want to and throw it into chat and get a second opinion and maybe nothing bad will happen. But know that if you get sued, if you get investigated, those logs are discoverable."
+  },
+  {
+    "start": 1179.4,
+    "speaker": "George Campbell",
+    "text": "I think where we're landing here is you need to do your due diligence on the front end. And if your confidence in your lawyer is so weak that you feel compelled to put it into chat, you probably need a different lawyer representing you or you're not the right fit for that firm."
+  },
+  {
+    "start": 1203.9,
+    "speaker": "Jordan Teague",
+    "text": "I think that's a fair conclusion."
+  }
+]
