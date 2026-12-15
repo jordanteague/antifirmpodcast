@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "dev:sample": "FEED_FILE=data/feed.sample.xml next dev",
-    "build": "node scripts/fetch-feed.mjs && next build",
+    "build": "next build",
     "build:sample": "FEED_FILE=data/feed.sample.xml next build",
     "start": "npx serve out",
     "lint": "tsc --noEmit"
