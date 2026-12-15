@@ -41,6 +41,7 @@ const prose = [
   "[&_h2]:mt-14 [&_h2]:font-display [&_h2]:text-[clamp(1.75rem,4vw,2.5rem)] [&_h2]:font-black [&_h2]:uppercase [&_h2]:leading-[0.95] [&_h2]:[font-stretch:75%]",
   "[&_h3]:mt-10 [&_h3]:font-display [&_h3]:text-[1.3rem] [&_h3]:font-bold [&_h3]:leading-snug sm:[&_h3]:text-[1.45rem]",
   "[&_h2+p]:mt-4 [&_h3+p]:mt-3",
+  "[&_ul]:mt-5 [&_ul]:list-disc [&_ul]:pl-7 [&_ol]:mt-5 [&_ol]:list-decimal [&_ol]:pl-7 [&_li]:mt-2 [&_li]:pl-1 [&_li]:marker:text-olive",
   "[&_a]:underline [&_a]:decoration-olive [&_a]:decoration-2 [&_a]:underline-offset-4 hover:[&_a]:text-olive",
   "[&_blockquote]:my-12 [&_blockquote]:border-l-[6px] [&_blockquote]:border-brand-lime [&_blockquote]:pl-6 [&_blockquote]:font-display [&_blockquote]:text-[1.4rem] [&_blockquote]:font-semibold [&_blockquote]:leading-snug sm:[&_blockquote]:text-[1.65rem]",
   "[&_cite]:mt-3 [&_cite]:block [&_cite]:text-[1rem] [&_cite]:font-normal [&_cite]:not-italic [&_cite]:text-ink-secondary",

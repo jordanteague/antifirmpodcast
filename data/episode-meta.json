@@ -236,6 +236,176 @@
         }
       ],
       "transcript": "ep003"
+    },
+    "6": {
+      "slug": "vibe-lawyering-congrats-thats-discoverable",
+      "hosts": [
+        "Jordan Teague",
+        "George Campbell"
+      ],
+      "category": "law",
+      "youtubeId": "K4QerwgF548",
+      "showNotes": [
+        "Your lawyer sends you a strategy memo, and the first thing you want to do is paste it into ChatGPT and ask if it's right. Jordan and George get why, and then explain why that second opinion could cost you the privilege that protected the memo in the first place.",
+        "They start with the difference between confidentiality and attorney-client privilege: an NDA keeps the other side quiet, but privilege keeps everyone out, the government included. Then they walk through how privilege gets waived, why your chat logs can be subpoenaed just like your Google searches, why it's different when your lawyer uses AI on your behalf, and how 30 pages of AI slop can run up your legal bill on top of the risk.",
+        "They close on what actually helps: using AI to fix business problems before they turn into lawsuits, the coming world of client bots checking in with law-firm bots, and the old-fashioned five-minute phone call with your lawyer, early.",
+        "Not legal advice. Obviously."
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Cold open"
+        },
+        {
+          "time": "00:15",
+          "title": "Intro"
+        },
+        {
+          "time": "00:38",
+          "title": "Fact-checking your lawyer with AI"
+        },
+        {
+          "time": "01:43",
+          "title": "Privilege vs. confidentiality"
+        },
+        {
+          "time": "05:52",
+          "title": "Why your AI chats are discoverable"
+        },
+        {
+          "time": "07:14",
+          "title": "Why lawyers can use AI"
+        },
+        {
+          "time": "10:01",
+          "title": "Using AI without your lawyer"
+        },
+        {
+          "time": "13:11",
+          "title": "Lawyers are fiduciaries. AI isn't."
+        },
+        {
+          "time": "15:22",
+          "title": "Bots talking to law-firm bots"
+        },
+        {
+          "time": "17:40",
+          "title": "What clients should actually do"
+        },
+        {
+          "time": "19:02",
+          "title": "Second opinions from AI"
+        }
+      ],
+      "transcript": "ep006"
+    },
+    "9": {
+      "slug": "your-case-isnt-the-flex-you-think-it-is",
+      "hosts": [
+        "Jordan Teague",
+        "George Campbell"
+      ],
+      "category": "law",
+      "showNotes": [
+        "Every litigator gets the call: “Bro, you've got to hear my case.” Jordan and George walk through why a case that feels like a sure thing often isn't one. Your receipts may not be admissible. The other side can sue you back. You may have been wronged without having any damages the law will pay for. Each side usually pays its own lawyers. And even a judgment is only a piece of paper until you collect on it.",
+        "They also get into what punitive damages really take, why cases are won on paper and not in a TV-style courtroom moment, and why the lawyer you want is the one who gives your case a critical eye instead of a hype man's “let's go.”",
+        "Not legal advice. Obviously."
+      ],
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Cold open"
+        },
+        {
+          "time": "00:07",
+          "title": "Intro"
+        },
+        {
+          "time": "00:30",
+          "title": "“Bro, you've got to hear my case”"
+        },
+        {
+          "time": "01:17",
+          "title": "Why clients think their case is so great"
+        },
+        {
+          "time": "02:42",
+          "title": "Receipts and the rules of evidence"
+        },
+        {
+          "time": "04:16",
+          "title": "There's always another side of the story"
+        },
+        {
+          "time": "04:55",
+          "title": "Counterclaims"
+        },
+        {
+          "time": "06:15",
+          "title": "The law may not care: no damages"
+        },
+        {
+          "time": "07:13",
+          "title": "Caps in the fine print"
+        },
+        {
+          "time": "07:55",
+          "title": "What a lawsuit costs, and how long it takes"
+        },
+        {
+          "time": "09:26",
+          "title": "Who pays the attorney's fees?"
+        },
+        {
+          "time": "10:53",
+          "title": "Opportunity cost"
+        },
+        {
+          "time": "11:43",
+          "title": "Damages 101"
+        },
+        {
+          "time": "13:15",
+          "title": "Punitive damages"
+        },
+        {
+          "time": "14:04",
+          "title": "Proving damages: the expert"
+        },
+        {
+          "time": "14:25",
+          "title": "Collecting a judgment"
+        },
+        {
+          "time": "15:43",
+          "title": "Will you even get your day in court?"
+        },
+        {
+          "time": "17:02",
+          "title": "TV lawyers vs. the written word"
+        },
+        {
+          "time": "18:05",
+          "title": "What you actually want from a lawyer"
+        },
+        {
+          "time": "18:31",
+          "title": "The architect and the surgeon"
+        },
+        {
+          "time": "20:00",
+          "title": "Lawyers wear many masks"
+        },
+        {
+          "time": "20:33",
+          "title": "The Madrid lawyer"
+        },
+        {
+          "time": "21:57",
+          "title": "Outro"
+        }
+      ],
+      "transcript": "ep009"
     }
   }
 }
