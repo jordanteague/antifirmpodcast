@@ -23,7 +23,7 @@ export const site = {
   featuredVideo: {
     youtubeId: "SFyGHuo0naA",
     title: "Billed for the Meeting",
-    description: "An 8-bit music video about the billable hour. LEVEL 1. TARGET: 2,400 HRS. Press start.",
+    description: "A music video about the billable hour. LEVEL 1. TARGET: 2,400 HRS. Press start.",
   },
   /** Builders, Not Billers email newsletter (beehiiv). */
   newsletter: {
