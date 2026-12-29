@@ -44,6 +44,21 @@ function headlineSize(title: string) {
   return "leading-[1.06] text-[clamp(2rem,5vw,3.5rem)] lg:text-[clamp(2.1rem,2.7vw,3rem)]";
 }
 
+/**
+ * The short line under the title: the feed description's opening sentence or two. The full
+ * description, in paragraphs, is in the show notes below, so the header stays beside the video.
+ */
+function dek(text: string, max = 220) {
+  const sentences = text.match(/[^.!?]+[.!?]+(\s|$)/g) ?? [text];
+  let out = "";
+  for (const s of sentences) {
+    if (out && (out + s).length > max) break;
+    out += s;
+  }
+  out = out.trim() || text;
+  return out.length > max + 40 ? `${out.slice(0, max).replace(/\s+\S*$/, "")}…` : out;
+}
+
 export default async function EpisodePage({ params }: Props) {
   const ep = await getEpisode((await params).slug);
   if (!ep) notFound();
@@ -103,7 +118,7 @@ export default async function EpisodePage({ params }: Props) {
                 <h1 className={`mt-5 text-balance tracking-[-0.02em] sm:mt-7 ${headlineSize(ep.title)}`}>{ep.title}</h1>
                 {ep.description && (
                   <p className="mt-6 max-w-[40ch] font-display text-[1.15rem] leading-relaxed text-ink-secondary sm:mt-8 sm:text-[1.35rem]">
-                    {ep.description}
+                    {dek(ep.description)}
                   </p>
                 )}
                 {ep.hosts.length > 0 && (
@@ -121,7 +136,7 @@ export default async function EpisodePage({ params }: Props) {
 
               <div
                 id={ep.youtubeId ? "watch" : undefined}
-                className={`relative mx-auto w-full self-center scroll-mt-40 lg:max-w-none ${ep.youtubeId ? "max-w-3xl" : "max-w-md"}`}
+                className={`relative mx-auto w-full self-start scroll-mt-40 lg:max-w-none ${ep.youtubeId ? "max-w-3xl" : "max-w-md"}`}
               >
                 <div aria-hidden="true" className="absolute inset-0 translate-x-3 translate-y-3 bg-ink sm:translate-x-4 sm:translate-y-4" />
                 {ep.youtubeId ? (
