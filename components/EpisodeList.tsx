@@ -1,17 +1,24 @@
 import Image from "next/image";
 import { site } from "@/data/site";
 import { categoryStyle } from "@/lib/categories";
+import { asset } from "@/lib/assets";
 import { episodeHref, episodeLabel, formatDate, type Episode } from "@/lib/episodes";
 
-export function EpisodeList({ episodes }: { episodes: Episode[] }) {
+/** How many episodes the home page sidebar shows before linking to the full archive. */
+export const SIDEBAR_LIMIT = 5;
+
+export function EpisodeList({ episodes, limit }: { episodes: Episode[]; limit?: number }) {
+  const shown = limit ? episodes.slice(0, limit) : episodes;
+  const more = episodes.length - shown.length;
   return (
     <aside aria-labelledby="all-episodes" className="min-w-0 border-t border-rule pt-6 lg:border-l lg:border-t-0 lg:pl-7 lg:pt-0">
       <h2 id="all-episodes" className="label mb-4 text-brand-blue">
-        All episodes
+        {more > 0 ? "Latest episodes" : "All episodes"}
       </h2>
       {episodes.length > 1 ? (
+        <>
         <ol className="grid gap-2.5">
-          {episodes.map((ep) => {
+          {shown.map((ep) => {
             const category = categoryStyle(ep.category);
             return (
               <li key={ep.id}>
@@ -50,6 +57,16 @@ export function EpisodeList({ episodes }: { episodes: Episode[] }) {
             );
           })}
         </ol>
+        {more > 0 && (
+          <a
+            href={asset("/episodes/")}
+            className="label group mt-5 inline-flex items-center gap-2 text-brand-lime underline-offset-4 hover:underline"
+          >
+            All {episodes.length} episodes
+            <span aria-hidden="true" className="text-xl transition-transform group-hover:translate-x-1">›</span>
+          </a>
+        )}
+        </>
       ) : (
         <div className="grid gap-3">
           <p className="text-[1.15rem] leading-snug">The first full episode is on its way.</p>

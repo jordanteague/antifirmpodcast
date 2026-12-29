@@ -1,7 +1,7 @@
 import { SiteHeader } from "@/components/SiteHeader";
 import { Hero } from "@/components/Hero";
 import { FeaturedEpisode } from "@/components/FeaturedEpisode";
-import { EpisodeList } from "@/components/EpisodeList";
+import { EpisodeList, SIDEBAR_LIMIT } from "@/components/EpisodeList";
 import { About } from "@/components/About";
 import { WatchSection } from "@/components/WatchSection";
 import { Subscribe } from "@/components/Subscribe";
@@ -23,7 +23,7 @@ export default async function HomePage() {
         <section id="episodes" aria-label="Episodes" className="border-y border-rule bg-background-latest">
           <div className="container-page grid gap-10 py-8 lg:grid-cols-[minmax(0,1fr)_21rem] lg:gap-14">
             {featured && <FeaturedEpisode episode={featured} />}
-            <EpisodeList episodes={all} />
+            <EpisodeList episodes={all} limit={SIDEBAR_LIMIT} />
           </div>
         </section>
         <WatchSection />
