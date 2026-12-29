@@ -9,9 +9,18 @@ on:
   pull_request:
     paths: [.github/workflows/live-check.yml]
   workflow_dispatch:
+  # Release mornings (Tuesdays, episodes go out at 12:01 AM Eastern = 05:01 UTC). If the site
+  # is missing an episode that is in the feed, the last step starts a rebuild by itself.
+  schedule:
+    - cron: "20 5 * * 2"
+    - cron: "50 5 * * 2"
+    - cron: "40 6 * * 2"
+    - cron: "15 8 * * 2"
+    - cron: "45 10 * * 2"
 
 permissions:
   contents: read
+  actions: write
 
 jobs:
   check:
@@ -32,7 +41,11 @@ jobs:
             case " $links " in *" $extra "*) ;; *) links="$links $extra" ;; esac
           done
           echo "::notice title=Home page episodes::$(echo $links)"
-          for path in $links; do
+          echo "$links" > /tmp/links.txt
+      - name: Check episode pages
+        run: |
+          bust="?check=$(date +%s)"
+          for path in $(cat /tmp/links.txt); do
             page=$(curl -sSL -w '\n%{http_code}' "https://antifirm.com$path$bust")
             code=$(echo "$page" | tail -1)
             title=$(echo "$page" | grep -o '<title>[^<]*</title>' | head -1 | sed 's/<[^>]*>//g')
@@ -71,3 +84,17 @@ jobs:
           print(f"::notice title=Apple Podcasts newest::HTTP {code} | {apple or 'none'}")
           code, _ = get("https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=xog1S9hgzJM&format=json")
           print(f"::notice title=YouTube xog1S9hgzJM oembed::HTTP {code}")
+      # A release is "missed" when the feed has more episodes than the home page links to.
+      # Only scheduled and manual runs repair, so a stale feed can't start an endless loop of rebuilds.
+      - name: Repair a missed release
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          feed=$(curl -sSL "https://anchor.fm/s/119848a18/podcast/rss?check=$(date +%s)" | grep -o '<item>' | wc -l)
+          home=$(curl -sSL "https://antifirm.com/?check=$(date +%s)" | grep -o 'href="/episodes/[^"#]*' | sort -u | wc -l)
+          echo "::notice title=Release check::feed episodes=$feed, home page episodes=$home"
+          if [ "$feed" -gt "$home" ]; then
+            echo "::warning title=Release check::The site is missing an episode from the feed. Starting a rebuild."
+            gh api -X POST "repos/${{ github.repository }}/actions/workflows/deploy.yml/dispatches" -f ref=main
+          fi
