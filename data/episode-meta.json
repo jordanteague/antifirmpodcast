@@ -344,6 +344,7 @@
         "Your lawyer sends you a strategy memo, and the first thing you want to do is paste it into ChatGPT and ask if it's right. Jordan and George get why, and then explain why that second opinion could cost you the privilege that protected the memo in the first place.",
         "They start with the difference between confidentiality and attorney-client privilege: an NDA keeps the other side quiet, but privilege keeps everyone out, the government included. Then they walk through how privilege gets waived, why your chat logs can be subpoenaed just like your Google searches, why it's different when your lawyer uses AI on your behalf, and how 30 pages of AI slop can run up your legal bill on top of the risk.",
         "They close on what actually helps: using AI to fix business problems before they turn into lawsuits, the coming world of client bots checking in with law-firm bots, and the old-fashioned five-minute phone call with your lawyer, early.",
+        "A note on work product: Some courts have recognized work product protection for AI materials that people representing themselves prepared for their own litigation. That protection is limited, and other courts have gone the other way on different facts. It generally wouldn't cover AI conversations that aren't connected to pending or anticipated litigation. This is general information, not legal advice.",
         "Not legal advice. Obviously."
       ],
       "chapters": [
